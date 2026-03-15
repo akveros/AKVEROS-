@@ -1,0 +1,44 @@
+{
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "features": {}
+}<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AKVEROS Marketplace</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>AKVEROS</h1>
+<p>Global Marketplace</p>
+</header>
+
+<div class="products">
+
+<div class="product">
+<h2>Wireless Headphones</h2>
+<p>$50</p>
+<button onclick="buyProduct('Wireless Headphones',50)">Buy Now</button>
+</div>
+
+<div class="product">
+<h2>Smart Watch</h2>
+<p>$80</p>
+<button onclick="buyProduct('Smart Watch',80)">Buy Now</button>
+</div>
+
+<div class="product">
+<h2>Gaming Mouse</h2>
+<p>$25</p>
+<button onclick="buyProduct('Gaming Mouse',25)">Buy Now</button>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
